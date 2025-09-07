@@ -1,0 +1,28 @@
+2025/09/07-19:45:45.548 4 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2025/09/07-19:45:45.555 4 Recovering log #5274
+2025/09/07-19:45:45.556 4 Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/005274.log 
+2025/09/07-19:46:08.825 4 Level-0 table #5278: started
+2025/09/07-19:46:08.835 4 Level-0 table #5278: 178799 bytes OK
+2025/09/07-19:46:08.839 4 Delete type=0 #5274
+2025/09/07-19:52:34.770 5 Level-0 table #5280: started
+2025/09/07-19:52:34.788 5 Level-0 table #5280: 710570 bytes OK
+2025/09/07-19:52:34.793 5 Delete type=0 #5277
+2025/09/07-19:52:34.793 5 Compacting 4@0 + 3@1 files
+2025/09/07-19:52:34.828 5 Generated table #5281@0: 1704 keys, 2108839 bytes
+2025/09/07-19:52:34.877 5 Generated table #5282@0: 374 keys, 3478234 bytes
+2025/09/07-19:52:34.887 5 Generated table #5283@0: 65 keys, 412911 bytes
+2025/09/07-19:52:34.887 5 Compacted 4@0 + 3@1 files => 5999984 bytes
+2025/09/07-19:52:34.889 5 compacted to: files[ 0 3 1 0 0 0 0 ]
+2025/09/07-19:52:34.890 5 Delete type=2 #5269
+2025/09/07-19:52:34.890 5 Delete type=2 #5271
+2025/09/07-19:52:34.890 5 Delete type=2 #5273
+2025/09/07-19:52:34.890 5 Delete type=2 #5280
+2025/09/07-19:52:34.890 5 Delete type=2 #5275
+2025/09/07-19:52:34.890 5 Delete type=2 #5270
+2025/09/07-19:52:34.890 5 Delete type=2 #5278
+2025/09/07-20:04:57.762 5 Level-0 table #5285: started
+2025/09/07-20:04:57.771 5 Level-0 table #5285: 22760 bytes OK
+2025/09/07-20:04:57.775 5 Delete type=0 #5279
+2025/09/07-20:37:18.661 5 Level-0 table #5287: started
+2025/09/07-20:37:18.687 5 Level-0 table #5287: 23394 bytes OK
+2025/09/07-20:37:18.693 5 Delete type=0 #5284

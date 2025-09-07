@@ -1,0 +1,6 @@
+2025/07/22-15:53:14.120 5f92 Creating DB /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_michalzalecki.com_0.indexeddb.leveldb since it was missing.
+2025/07/22-15:53:14.131 5f92 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_michalzalecki.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/07/22-15:53:58.523 5f92 Level-0 table #5: started
+2025/07/22-15:53:58.527 5f92 Level-0 table #5: 7959 bytes OK
+2025/07/22-15:53:58.531 5f92 Delete type=0 #3
+2025/07/22-15:53:58.531 5f92 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

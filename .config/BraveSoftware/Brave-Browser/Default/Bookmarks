@@ -1,0 +1,204 @@
+{
+   "checksum": "9ff4474ceb952d27a02634fbe1092bfc",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13345043714000000",
+            "date_last_used": "0",
+            "guid": "35ab5476-600b-491a-907e-cb0847e43e39",
+            "id": "5",
+            "name": "Make your PWAs look and launch beautifully - YouTube",
+            "type": "url",
+            "url": "https://www.youtube.com/watch?v=gCC6gpdZnWk"
+         }, {
+            "date_added": "13345044330000000",
+            "date_last_used": "0",
+            "guid": "6d5e152c-ba92-4b28-b83a-f83f6c53373d",
+            "id": "6",
+            "name": "ChatGPT",
+            "type": "url",
+            "url": "https://chat.openai.com/"
+         }, {
+            "date_added": "13345545303000000",
+            "date_last_used": "0",
+            "guid": "a653ca7a-ee4b-486e-940d-61fca3df283e",
+            "id": "7",
+            "name": "(42) Make your PWAs look and launch beautifully - YouTube",
+            "type": "url",
+            "url": "https://www.youtube.com/watch?v=uuKBqHDnJ2k"
+         }, {
+            "date_added": "13345627268000000",
+            "date_last_used": "0",
+            "guid": "444f78fb-5ddd-4743-915e-64eb6851df03",
+            "id": "8",
+            "name": "JETBRA.IN CHECKER | IPFS",
+            "type": "url",
+            "url": "https://3.jetbra.in/"
+         }, {
+            "children": [ {
+               "date_added": "13347786954000000",
+               "date_last_used": "0",
+               "guid": "788c5506-0fb2-444a-81f6-764a09e5d8d0",
+               "id": "10",
+               "name": "MTV - Free Live Stream - TV247.US - Watch TV Online for Free",
+               "type": "url",
+               "url": "https://tv247.us/watch/mtv-free-stream/"
+            }, {
+               "date_added": "13349799901000000",
+               "date_last_used": "0",
+               "guid": "22fc4c73-45a3-4b24-9c3c-fc3935d5f6dc",
+               "id": "11",
+               "name": "سرزمین هوشمند پاد - ورود",
+               "type": "url",
+               "url": "https://podschedule.ir/"
+            }, {
+               "date_added": "13357727721000000",
+               "date_last_used": "0",
+               "guid": "588f13c8-43a2-4e34-9419-3d2d872c823d",
+               "id": "12",
+               "name": "صرافی نوبیتکس : بزرگترین صرافی ارز دیجیتال ایران | خرید ارز دیجیتال",
+               "type": "url",
+               "url": "https://nobitex.ir/panel/verification/"
+            }, {
+               "date_added": "13364124457000000",
+               "date_last_used": "0",
+               "guid": "85bc56ce-529c-42b9-8611-5172c1502577",
+               "id": "13",
+               "name": "Read this",
+               "type": "url",
+               "url": "https://stackoverflow.com/questions/56910036/when-to-use-usecallback-usememo-and-useeffect"
+            }, {
+               "date_added": "13364216924000000",
+               "date_last_used": "0",
+               "guid": "aeb17b9e-39da-47a3-b43c-e59484f58b4f",
+               "id": "14",
+               "name": "decorator",
+               "type": "url",
+               "url": "https://www.patterns.dev/vanilla/singleton-pattern"
+            }, {
+               "date_added": "13390145676000000",
+               "date_last_used": "0",
+               "guid": "afc4a19a-4d69-419c-9e1d-d422c1ab797b",
+               "id": "15",
+               "name": "Elastic",
+               "type": "url",
+               "url": "http://10.248.34.174:5601/s/podima/login?next=%2Fs%2Fpodima%2Fapp%2Fdiscover#/?_g=(filters:!(),query:(language:kuery,query:''),refreshInterval:(pause:!t,value:60000),time:(from:now-7m,to:now))&_a=(columns:!(message),filters:!(('$state':(store:appState),meta:(alias:!n,disabled:!f,field:message,index:'47fdeed6-f15c-482a-9548-b365771d926f',key:message,negate:!f,params:(query:'%22level%22:%22info%22'),type:phrase),query:(match_phrase:(message:'%22level%22:%22info%22'))),('$state':(store:appState),meta:(alias:!n,disabled:!f,field:message,index:'47fdeed6-f15c-482a-9548-b365771d926f',key:message,negate:!f,params:(query:'%22meta%22:%22subscribeUserToPushNotificationsDone%22'),type:phrase),query:(match_phrase:(message:'%22meta%22:%22subscribeUserToPushNotificationsDone%22')))),index:'47fdeed6-f15c-482a-9548-b365771d926f',interval:auto,query:(language:kuery,query:''),sort:!(!('@timestamp',desc)),viewMode:documents)"
+            }, {
+               "date_added": "13392027903000000",
+               "date_last_used": "0",
+               "guid": "0a84acae-59aa-4bc1-b2ad-ea8f070ab98f",
+               "id": "16",
+               "name": "Elastic",
+               "type": "url",
+               "url": "http://10.248.34.174:5601/login?next=%2F"
+            }, {
+               "date_added": "13392027932000000",
+               "date_last_used": "0",
+               "guid": "e9de11d0-fda8-4061-90ff-d5c144053dba",
+               "id": "17",
+               "name": "Home - Elastic",
+               "type": "url",
+               "url": "http://10.248.34.174:5601/s/podima/app/home#/"
+            }, {
+               "date_added": "13393772634000000",
+               "date_last_used": "0",
+               "guid": "027c82d7-c616-45f3-8e0b-6b35ad9eed72",
+               "id": "18",
+               "name": "backiee - Free Ultra HD wallpaper platform",
+               "type": "url",
+               "url": "https://backiee.com/"
+            } ],
+            "date_added": "13394455681986259",
+            "date_last_used": "0",
+            "date_modified": "0",
+            "guid": "a20fb73b-2434-49ed-b349-c3dfdcd34b15",
+            "id": "9",
+            "name": "Imported",
+            "type": "folder"
+         }, {
+            "date_added": "13394645300798476",
+            "date_last_used": "0",
+            "guid": "70a6aba3-11bd-4781-b058-5e138afdd90f",
+            "id": "20",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "#Sacho# | Flickr",
+            "type": "url",
+            "url": "https://www.flickr.com/photos/sacho2000/"
+         }, {
+            "date_added": "13396813224053914",
+            "date_last_used": "0",
+            "guid": "2692ffa5-4d7e-44b7-ba6e-e09edd002a0b",
+            "id": "22",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Unicode Character Table - Full List of Unicode Symbols (◕‿◕) SYMBL",
+            "type": "url",
+            "url": "https://symbl.cc/en/unicode-table/#supplemental-symbols-and-pictographs"
+         }, {
+            "date_added": "13396875615180885",
+            "date_last_used": "0",
+            "guid": "672df18f-e904-438f-a7ac-b5b548326026",
+            "id": "24",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Hoppscotch",
+            "type": "url",
+            "url": "https://api-runner.sandpod.ir/"
+         }, {
+            "date_added": "13396980478524201",
+            "date_last_used": "0",
+            "guid": "0869a407-36db-487a-ae39-087de9a84523",
+            "id": "26",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Bitcoin API - API Ninjas",
+            "type": "url",
+            "url": "https://api-ninjas.com/api/bitcoin"
+         }, {
+            "date_added": "13397054861941280",
+            "date_last_used": "0",
+            "guid": "aebade39-042e-4fd8-9f8b-b34da697d8d1",
+            "id": "28",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Swagger API",
+            "type": "url",
+            "url": "http://172.16.110.25:8003/apidocs/?urls.primaryName=podcache"
+         } ],
+         "date_added": "13394448523687704",
+         "date_last_used": "0",
+         "date_modified": "13397054861941280",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13394448523687705",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13394448523687707",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

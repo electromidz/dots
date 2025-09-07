@@ -1,0 +1,14 @@
+2025/09/07-19:45:48.570 7bf39 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_karsu.dotin.ir_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/07-19:45:48.570 7bf39 Recovering log #276
+2025/09/07-19:45:48.570 7bf39 Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_karsu.dotin.ir_0.indexeddb.leveldb/000276.log 
+2025/09/07-19:45:48.571 7bf39 Delete type=2 #274
+2025/09/07-19:45:48.607 7bf37 Level-0 table #281: started
+2025/09/07-19:45:48.611 7bf37 Level-0 table #281: 654 bytes OK
+2025/09/07-19:45:48.614 7bf37 Delete type=0 #276
+2025/09/07-19:45:48.614 7bf2d Manual compaction at level-0 from '\x00E\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00F\x00\x00\x00' @ 0 : 0; will stop at '\x00E\x00\x00\x05' @ 1688 : 1
+2025/09/07-19:45:48.614 7bf2d Compacting 1@0 + 1@1 files
+2025/09/07-19:45:48.617 7bf2d Generated table #282@0: 14 keys, 1069 bytes
+2025/09/07-19:45:48.617 7bf2d Compacted 1@0 + 1@1 files => 1069 bytes
+2025/09/07-19:45:48.619 7bf2d compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/07-19:45:48.620 7bf2d Delete type=2 #281
+2025/09/07-19:45:48.620 7bf2d Manual compaction at level-0 from '\x00E\x00\x00\x05' @ 1688 : 1 .. '\x00F\x00\x00\x00' @ 0 : 0; will stop at (end)

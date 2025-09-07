@@ -1,0 +1,110 @@
+[2025-06-23 12:05:53.298] [info]  Running version 11.2.0
+[2025-06-23 12:05:53.329] [error] [electron client protocol] FAILED to set default protocol 'insomnia://'
+[2025-06-23 12:05:53.357] [info]  [electron client protocol] the current executable is not the default protocol for 'insomnia://'
+[2025-06-23 12:05:53.479] [error] [electron client protocol] the default application set for 'insomnia://' was not found
+[2025-06-23 12:05:53.824] [info]  [fix] Running database repairs
+[2025-06-23 12:05:53.917] [info]  [db] Initialized DB at /home/o/.config/Insomnia/insomnia.$TYPE.db
+[2025-06-23 12:05:53.918] [info]  [db] Init responses DB
+[2025-06-23 12:05:53.918] [info]  [db] Init websocket-responses DB
+[2025-06-23 12:05:53.923] [info]  [main] Initializing Scratch Pad Project
+[2025-06-23 12:05:53.925] [info]  [main] Initializing Scratch Pad
+[2025-06-23 12:05:53.926] [info]  [ElectronStorage] Initialized at /home/o/.config/Insomnia/localStorage
+[2025-06-23 12:05:54.031] [info]  [main] Loading file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/index.html
+[2025-06-23 12:05:54.050] [info]  [main] Registering the hidden window restarting handler
+[2025-06-23 12:05:54.051] [info]  [updater] Not supported on this platform linux
+[2025-06-23 12:05:56.294] [info]  [main] Window ready, handling command line arguments [ '/tmp/.mount_InsomnLxZxvC/insomnia' ]
+[2025-06-23 12:05:56.296] [info]  [main] Check args and create windows []
+[2025-06-23 12:05:56.298] [info]  [main] Checking for newer version than  11.2.0
+[2025-06-23 12:06:34.405] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:06:34.652] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:06:44.423] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:06:44.505] [warn]  [analytics] Error sending segment event TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:53:5)
+    at Timeout._onTimeout (node:internal/abort_controller:155:9)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+[2025-06-23 12:06:51.423] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:06:54.531] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:07:01.515] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:07:01.649] [warn]  [analytics] Error sending segment event TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:53:5)
+    at Timeout._onTimeout (node:internal/abort_controller:155:9)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+[2025-06-23 12:07:01.650] [warn]  [analytics] Error sending segment event TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:53:5)
+    at Timeout._onTimeout (node:internal/abort_controller:155:9)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+[2025-06-23 12:07:01.651] [warn]  [analytics] Error sending segment event TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:53:5)
+    at Timeout._onTimeout (node:internal/abort_controller:155:9)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+[2025-06-23 12:07:04.768] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:07:11.643] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:07:20.027] [error] Error: net::ERR_NETWORK_CHANGED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:07:20.030] [info]  [main] Error checking for newer version Error: net::ERR_UNEXPECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:08:44.821] [warn]  [analytics] Error sending segment event TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:53:5)
+    at Timeout._onTimeout (node:internal/abort_controller:155:9)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+[2025-06-23 12:08:56.006] [warn]  [analytics] Error sending segment event TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:53:5)
+    at Timeout._onTimeout (node:internal/abort_controller:155:9)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+[2025-06-23 12:09:09.373] [warn]  [analytics] Error sending segment event TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:53:5)
+    at Timeout._onTimeout (node:internal/abort_controller:155:9)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+[2025-06-23 12:10:22.345] [warn]  [analytics] Error sending segment event TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:53:5)
+    at Timeout._onTimeout (node:internal/abort_controller:155:9)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+[2025-06-23 12:10:38.582] [warn]  [analytics] Error sending segment event TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:53:5)
+    at Timeout._onTimeout (node:internal/abort_controller:155:9)
+    at listOnTimeout (node:internal/timers:594:17)
+    at process.processTimers (node:internal/timers:529:7)
+[2025-06-23 12:12:04.423] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:12:04.673] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:12:14.476] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:12:15.487] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:12:24.610] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+[2025-06-23 12:12:25.548] [error] Error: net::ERR_TIMED_OUT
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123459)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)

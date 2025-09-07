@@ -1,0 +1,18 @@
+2025/06/15-09:57:02.603 377 Creating DB /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.starlink.com_0.indexeddb.leveldb since it was missing.
+2025/06/15-09:57:02.609 377 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.starlink.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/06/15-09:57:02.673 379 Level-0 table #5: started
+2025/06/15-09:57:02.675 379 Level-0 table #5: 1297 bytes OK
+2025/06/15-09:57:02.679 379 Delete type=0 #3
+2025/06/15-09:57:02.679 377 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/06/15-09:58:27.187 378 Level-0 table #7: started
+2025/06/15-09:58:27.190 378 Level-0 table #7: 5446 bytes OK
+2025/06/15-09:58:27.195 378 Delete type=0 #4
+2025/06/15-09:58:27.195 378 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/06/15-09:58:27.196 378 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x04\x01\x02\x013\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x005\x004\x007\x008\x006\x009\x004\x005\x000\x007\x007\x009\x00:\x00w\x00e\x00b\x00:\x007\x008\x00e\x001\x00e\x00b\x009\x00a\x00d\x000\x002\x009\x009\x009\x004\x008\x001\x001\x004\x00e\x00b\x00e' @ 160 : 1
+2025/06/15-09:58:27.196 378 Compacting 1@1 + 1@2 files
+2025/06/15-09:58:27.199 378 Generated table #8@1: 51 keys, 1992 bytes
+2025/06/15-09:58:27.200 378 Compacted 1@1 + 1@2 files => 1992 bytes
+2025/06/15-09:58:27.203 378 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/06/15-09:58:27.203 378 Delete type=2 #7
+2025/06/15-09:58:27.204 378 Delete type=2 #5
+2025/06/15-09:58:27.204 378 Manual compaction at level-1 from '\x00\x04\x01\x02\x013\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x005\x004\x007\x008\x006\x009\x004\x005\x000\x007\x007\x009\x00:\x00w\x00e\x00b\x00:\x007\x008\x00e\x001\x00e\x00b\x009\x00a\x00d\x000\x002\x009\x009\x009\x004\x008\x001\x001\x004\x00e\x00b\x00e' @ 160 : 1 .. (end); will stop at (end)

@@ -1,0 +1,6 @@
+2025/08/13-15:09:31.540 61d Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_teams.live.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/13-15:09:31.540 61d Recovering log #4
+2025/08/13-15:09:31.541 61d Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_teams.live.com_0.indexeddb.leveldb/000004.log 
+2025/08/13-15:13:31.311 61e Level-0 table #8: started
+2025/08/13-15:13:31.376 61e Level-0 table #8: 1268221 bytes OK
+2025/08/13-15:13:31.382 61e Delete type=0 #4

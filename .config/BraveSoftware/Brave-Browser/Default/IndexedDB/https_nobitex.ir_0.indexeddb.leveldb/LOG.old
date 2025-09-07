@@ -1,0 +1,17 @@
+2025/06/29-10:42:41.051 8a0 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_nobitex.ir_0.indexeddb.leveldb/MANIFEST-000001
+2025/06/29-10:42:41.052 8a0 Recovering log #8
+2025/06/29-10:42:41.052 8a0 Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_nobitex.ir_0.indexeddb.leveldb/000008.log 
+2025/06/29-10:42:41.062 8a0 Level-0 table #14: started
+2025/06/29-10:42:41.065 8a0 Level-0 table #14: 624 bytes OK
+2025/06/29-10:42:41.069 8a0 Delete type=0 #8
+2025/06/29-10:42:41.070 8a0 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/06/29-10:43:00.120 8a1 Level-0 table #16: started
+2025/06/29-10:43:00.123 8a1 Level-0 table #16: 1187 bytes OK
+2025/06/29-10:43:00.127 8a1 Delete type=0 #13
+2025/06/29-10:43:00.127 8a1 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x00\x00\x05' @ 129 : 1
+2025/06/29-10:43:00.127 8a1 Compacting 1@0 + 1@1 files
+2025/06/29-10:43:00.129 8a1 Generated table #17@0: 18 keys, 965 bytes
+2025/06/29-10:43:00.129 8a1 Compacted 1@0 + 1@1 files => 965 bytes
+2025/06/29-10:43:00.132 8a1 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/06/29-10:43:00.132 8a1 Delete type=2 #16
+2025/06/29-10:43:00.133 8a1 Manual compaction at level-0 from '\x00\x05\x00\x00\x05' @ 129 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

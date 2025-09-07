@@ -1,0 +1,47 @@
+2025/09/07-20:32:06.273 7bf2d Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_gram.pod.ir_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/07-20:32:06.273 7bf2d Recovering log #179
+2025/09/07-20:32:06.273 7bf2d Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_gram.pod.ir_0.indexeddb.leveldb/000179.log 
+2025/09/07-20:32:06.274 7bf2d Delete type=2 #178
+2025/09/07-20:32:06.293 7bf36 Level-0 table #184: started
+2025/09/07-20:32:06.295 7bf36 Level-0 table #184: 651 bytes OK
+2025/09/07-20:32:06.299 7bf36 Delete type=0 #179
+2025/09/07-20:32:06.299 7bf2e Manual compaction at level-0 from '\x007\x00\x00\x00' @ 72057594037927935 : 1 .. '\x008\x00\x00\x00' @ 0 : 0; will stop at '\x007\x00\x00\x05' @ 1168 : 1
+2025/09/07-20:32:06.299 7bf2e Compacting 1@0 + 1@1 files
+2025/09/07-20:32:06.301 7bf2e Generated table #185@0: 19 keys, 976 bytes
+2025/09/07-20:32:06.302 7bf2e Compacted 1@0 + 1@1 files => 976 bytes
+2025/09/07-20:32:06.305 7bf2e compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/07-20:32:06.305 7bf2e Delete type=2 #184
+2025/09/07-20:32:06.305 7bf2e Manual compaction at level-0 from '\x007\x00\x00\x05' @ 1168 : 1 .. '\x008\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/07-20:32:06.452 7bf2c Level-0 table #187: started
+2025/09/07-20:32:06.455 7bf2c Level-0 table #187: 654 bytes OK
+2025/09/07-20:32:06.458 7bf2c Delete type=0 #183
+2025/09/07-20:32:06.458 7bf2c Delete type=2 #181
+2025/09/07-20:32:06.458 7bf2c Manual compaction at level-0 from '\x008\x00\x00\x00' @ 72057594037927935 : 1 .. '\x009\x00\x00\x00' @ 0 : 0; will stop at '\x008\x00\x00\x05' @ 1187 : 1
+2025/09/07-20:32:06.458 7bf2c Compacting 1@0 + 1@1 files
+2025/09/07-20:32:06.461 7bf2c Generated table #188@0: 19 keys, 974 bytes
+2025/09/07-20:32:06.461 7bf2c Compacted 1@0 + 1@1 files => 974 bytes
+2025/09/07-20:32:06.463 7bf2c compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/07-20:32:06.464 7bf2c Delete type=2 #187
+2025/09/07-20:32:06.464 7bf2c Manual compaction at level-0 from '\x008\x00\x00\x05' @ 1187 : 1 .. '\x009\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/07-20:36:16.743 7bf2d Level-0 table #190: started
+2025/09/07-20:36:16.745 7bf2d Level-0 table #190: 654 bytes OK
+2025/09/07-20:36:16.749 7bf2d Delete type=2 #185
+2025/09/07-20:36:16.749 7bf2d Delete type=0 #186
+2025/09/07-20:36:16.749 7bf2d Manual compaction at level-0 from '\x009\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00:\x00\x00\x00' @ 0 : 0; will stop at '\x009\x00\x00\x05' @ 1206 : 1
+2025/09/07-20:36:16.749 7bf2d Compacting 1@0 + 1@1 files
+2025/09/07-20:36:16.752 7bf2d Generated table #191@0: 19 keys, 984 bytes
+2025/09/07-20:36:16.752 7bf2d Compacted 1@0 + 1@1 files => 984 bytes
+2025/09/07-20:36:16.755 7bf2d compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/07-20:36:16.755 7bf2d Delete type=2 #190
+2025/09/07-20:36:16.755 7bf2d Manual compaction at level-0 from '\x009\x00\x00\x05' @ 1206 : 1 .. '\x00:\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/07-20:36:16.913 7bf2c Level-0 table #193: started
+2025/09/07-20:36:16.915 7bf2c Level-0 table #193: 654 bytes OK
+2025/09/07-20:36:16.919 7bf2c Delete type=0 #189
+2025/09/07-20:36:16.919 7bf2c Delete type=2 #188
+2025/09/07-20:36:16.919 7bf2c Manual compaction at level-0 from '\x00:\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00;\x00\x00\x00' @ 0 : 0; will stop at '\x00:\x00\x00\x05' @ 1225 : 1
+2025/09/07-20:36:16.919 7bf2c Compacting 1@0 + 1@1 files
+2025/09/07-20:36:16.922 7bf2c Generated table #194@0: 23 keys, 1022 bytes
+2025/09/07-20:36:16.922 7bf2c Compacted 1@0 + 1@1 files => 1022 bytes
+2025/09/07-20:36:16.925 7bf2c compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/07-20:36:16.926 7bf2c Delete type=2 #193
+2025/09/07-20:36:16.926 7bf2c Manual compaction at level-0 from '\x00:\x00\x00\x05' @ 1225 : 1 .. '\x00;\x00\x00\x00' @ 0 : 0; will stop at (end)

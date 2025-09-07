@@ -1,0 +1,789 @@
+{
+	"stateVersion": 72,
+	"global_desktopSettings_modalMode": {
+		"isModalModeActive": false
+	},
+	"global_desktopSettings_openAtLogin": false,
+	"global_desktopSettings_window": {
+		"width": 1004,
+		"height": 1003,
+		"isMaximized": false,
+		"displayBounds": {
+			"x": 3840,
+			"y": 0,
+			"width": 1920,
+			"height": 1080
+		},
+		"x": 3870,
+		"y": 49,
+		"zoomFactor": 1
+	},
+	"global_loginEmail_storedEmail": null,
+	"global_applicationId_appId": "d6ae4864-e2eb-4cfc-9004-5770f725fd06",
+	"global_biometricSettings_promptCancelled": null,
+	"global_config_byServer": {
+		"https://api.bitwarden.com": {
+			"featureStates": {
+				"pm-10308-account-deprovisioning": true,
+				"pm-12337-refactor-sso-details-endpoint": true,
+				"pm-15493-restrict-item-deletion-to-can-manage-permission": true,
+				"pm-14439-policy-requirements": false,
+				"pm-16811-optimize-invite-user-flow-to-fail-fast": false,
+				"event-based-organization-integrations": false,
+				"pm-19917-separate-custom-role-permissions": true,
+				"pm-22583-refactor-import-async": true,
+				"pm-19467-create-default-location": false,
+				"pm-23113-optimize-get-members-endpoint": true,
+				"pm-9112-device-approval-persistence": false,
+				"pm-9115-two-factor-extension-data-persistence": false,
+				"email-verification": true,
+				"unauth-ui-refresh": true,
+				"pm-14938-browser-extension-login-approvals": false,
+				"pm-16117-set-initial-password-refactor": true,
+				"pm-16117-change-existing-password-refactor": true,
+				"pm-17128-recovery-code-login": true,
+				"pm-18612-otp-6-digits": true,
+				"idp-auto-submit-login": true,
+				"use-tree-walker-api-for-page-details-collection": true,
+				"inline-menu-field-qualification": true,
+				"inline-menu-positioning-improvements": true,
+				"ssh-agent": true,
+				"ssh-version-check-qa-override": false,
+				"generate-identity-fill-script-refactor": true,
+				"delay-fido2-page-script-init-within-mv2": true,
+				"notification-bar-add-login-improvements": true,
+				"block-browser-injections-by-domain": true,
+				"notification-refresh": true,
+				"enable-new-card-combined-expiry-autofill": true,
+				"macos-native-credential-sync": false,
+				"inline-menu-totp": true,
+				"windows-desktop-autotype": false,
+				"PM-8163-trial-payment": false,
+				"pm-17772-admin-initiated-sponsorships": true,
+				"use-pricing-service": true,
+				"pm-12276-breadcrumbing-for-business-features": false,
+				"pm-19422-allow-automatic-tax-updates": true,
+				"pm-199566-update-msp-to-charge-automatically": true,
+				"pm-19956-require-provider-payment-method-during-setup": true,
+				"use-organization-warnings-service": true,
+				"pm-20322-allow-trial-length-0": true,
+				"pm-21092-set-non-us-business-use-to-reverse-charge": true,
+				"pm-21383-get-provider-price-from-stripe": true,
+				"pm-21881-manage-payment-details-outside-checkout": true,
+				"pm-21821-provider-portal-takeover": true,
+				"return-error-on-existing-keypair": true,
+				"PM-4154-bulk-encryption-service": true,
+				"pm-12241-private-key-regeneration": false,
+				"argon2-default": false,
+				"userkey-rotation-v2": true,
+				"ssh-key-vault-item": true,
+				"use-sdk-for-decryption": true,
+				"pm-17987-block-type-0": true,
+				"native-carousel-flow": true,
+				"native-create-account-flow": true,
+				"import-logins-flow": true,
+				"app-review-prompt": true,
+				"mutual-tls": true,
+				"single-tap-passkey-creation": true,
+				"single-tap-passkey-authentication": true,
+				"enable-pm-bwa-sync": true,
+				"anon-addy-self-host-alias": true,
+				"simple-login-self-host-alias": true,
+				"enable-pm-flight-recorder": true,
+				"mobile-error-reporting": true,
+				"android-chrome-autofill": true,
+				"pm-18970-user-managed-privileged-apps": false,
+				"enable-pm-prelogin-settings": true,
+				"app-intents": true,
+				"persist-popup-view": true,
+				"storage-reseed-refactor": true,
+				"web-push": false,
+				"ipc-channel-framework": false,
+				"pm-19388-push-notifications-when-locked": false,
+				"desktop-send-ui-refresh": false,
+				"pm-19976-use-sdk-password-generators": false,
+				"pm-8851-browser-onboarding-nudge": true,
+				"pm-9111-extension-persist-add-edit-form": true,
+				"security-tasks": true,
+				"cipher-key-encryption": false,
+				"pm-18520-desktop-cipher-forms": true,
+				"pm-19941-migrate-cipher-domain-to-sdk": false,
+				"pm-10609-end-user-notifications": true,
+				"phishing-detection": false,
+				"pm-16442-remove-card-item-type-policy": false,
+				"pm-22134-sdk-cipher-list-view": false,
+				"pm-19315-end-user-activation-mvp": false,
+				"pm-22136-sdk-cipher-encryption": false
+			},
+			"version": "2025.7.3",
+			"gitHash": "375af7c4",
+			"server": null,
+			"utcDate": "2025-08-10T15:16:44.357Z",
+			"environment": {
+				"cloudRegion": "US",
+				"vault": "https://vault.bitwarden.com",
+				"api": "https://api.bitwarden.com",
+				"identity": "https://identity.bitwarden.com",
+				"notifications": "https://notifications.bitwarden.com",
+				"sso": "https://sso.bitwarden.com"
+			},
+			"push": {
+				"pushTechnology": 0,
+				"vapidPublicKey": null
+			},
+			"settings": {
+				"disableUserRegistration": false
+			}
+		}
+	},
+	"global_account_accounts": {
+		"a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8": {
+			"email": "electromidz@gmail.com",
+			"emailVerified": true
+		}
+	},
+	"global_account_activity": {
+		"a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8": "2025-08-10T15:16:56.711Z"
+	},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_environment_environment": {},
+	"global_account_activeAccountId": "a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8",
+	"a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8": {
+		"keys": {
+			"cryptoSymmetricKey": {}
+		},
+		"profile": {
+			"userId": "a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8",
+			"email": "electromidz@gmail.com"
+		}
+	},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_userDecryptionOptions_decryptionOptions": {
+		"hasMasterPassword": true
+	},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_vaultTimeoutSettings_vaultTimeoutAction": "lock",
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_vaultTimeoutSettings_vaultTimeout": "onRestart",
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_token_accessToken": "eyJhbGciOiJSUzI1NiIsImtpZCI6IkJDMzZDMjE0REI0OEYyMzVCNzdEQTNGMTcyMEMxQTM1QTk2MkVBNDNSUzI1NiIsIng1dCI6InZEYkNGTnRJOGpXM2ZhUHhjZ3dhTmFsaTZrTSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2lkZW50aXR5LmJpdHdhcmRlbi5jb20iLCJuYmYiOjE3NTQ4MjY0MTIsImlhdCI6MTc1NDgyNjQxMiwiZXhwIjoxNzU0ODMwMDEyLCJzY29wZSI6WyJhcGkiLCJvZmZsaW5lX2FjY2VzcyJdLCJhbXIiOlsiQXBwbGljYXRpb24iXSwiY2xpZW50X2lkIjoiZGVza3RvcCIsInN1YiI6ImE5MWNlYjg0LTRjMmYtNDk5NS1iM2Q0LWIwZmYwMGE5YWZhOCIsImF1dGhfdGltZSI6MTc1MzE2ODEwMiwiaWRwIjoiYml0d2FyZGVuIiwicHJlbWl1bSI6ZmFsc2UsImVtYWlsIjoiZWxlY3Ryb21pZHpAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsInNzdGFtcCI6Ik5TQ0xMSzNVQzdMNk1YQ043QUFOTk9WV0xBNUpMSzc1IiwiZGV2aWNlIjoiZDZhZTQ4NjQtZTJlYi00Y2ZjLTkwMDQtNTc3MGY3MjVmZDA2IiwiZGV2aWNldHlwZSI6IkxpbnV4RGVza3RvcCIsImp0aSI6IkJCQjkwQUNGQTg2Q0Y1RDNCODlENzhBQzg4RDVDOENDIn0.VnyZPGDR_rPRswoO4bzJk3igwLQLaHJJvX6VKa1MMQkpqJxmmmThq137Xy1WF44-w_F3C-A438rcHsnX61XsqEeeR0SLTatOIMEjcTuGOt27id51tG1g1_AEV-4INmvMm_s9RGL-vAYHEBOZ-rmKQ92r0v6eeyoxVmzZr1nfc7CYQzcMSBjo_uFU4KR-ExktrPGTILpqTABgdmrtF9O8wHe1oizkAqkqvmwbYYF1k1TEktWBhaH2K3qym8PxJulwhETKUtcZAhsBbcoxKbXoME5qZapAnMl2dpRKJKzzGfzaU-wU56Nnt2W9_wftEJWC3Fzb_rQpjRxKnuuiGBl7Im4KEAyMeputLOpacCL8uCGHvbdxPK9PLl80xpuRjVMoZcSSLGTG0iB74v_7-FJ51B8PnEq45xc1yaHYQrpyjfCiIN7Hr95lmxBxLmmDlUPhY6-9eIi3FCkzUrB2aFEjf1OdsPYMPhYSYJKUFtpT05uLOuXhTH2COR-12sL8gdnyAEl4hMs1J2dxpqEfUJ1za8KbrTUxkzyeSuV_IQL2rQ43n5AktJBGBu8Kv0Qw48GdZP6BE3NWthLtc7BHMOHFZM6Ng8ktwoJQ52w_wKVB5CgtTCgFFQ1q3trIJLk52RrQiYBk9aA1N1ssnViHhgBqPpSXqgO6y6MBNQwB_zdigF4",
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_token_refreshToken": "6518E1F79A2A44E663E1E75D8D9A499FDB4164B0E610F3D2E4A947C3A9F4224F-1",
+	"global_clearEvent_logout": [
+		{
+			"state": "kdfConfig",
+			"key": "kdfConfig",
+			"location": "disk"
+		},
+		{
+			"state": "billing",
+			"key": "accountProfile",
+			"location": "disk"
+		},
+		{
+			"state": "masterPassword",
+			"key": "masterKey",
+			"location": "memory"
+		},
+		{
+			"state": "masterPassword",
+			"key": "masterKeyHash",
+			"location": "disk"
+		},
+		{
+			"state": "masterPassword",
+			"key": "masterKeyEncryptedUserKey",
+			"location": "disk"
+		},
+		{
+			"state": "crypto",
+			"key": "userKey",
+			"location": "memory"
+		},
+		{
+			"state": "crypto",
+			"key": "everHadUserKey",
+			"location": "disk"
+		},
+		{
+			"state": "crypto",
+			"key": "privateKey",
+			"location": "disk"
+		},
+		{
+			"state": "environment",
+			"key": "cloudRegion",
+			"location": "memory"
+		},
+		{
+			"state": "config",
+			"key": "serverConfig",
+			"location": "disk"
+		},
+		{
+			"state": "crypto",
+			"key": "providerKeys",
+			"location": "disk"
+		},
+		{
+			"state": "crypto",
+			"key": "organizationKeys",
+			"location": "disk"
+		},
+		{
+			"state": "token",
+			"key": "securityStamp",
+			"location": "memory"
+		},
+		{
+			"state": "account",
+			"key": "verifyNewDeviceLogin",
+			"location": "disk"
+		},
+		{
+			"state": "keyConnector",
+			"key": "usesKeyConnector",
+			"location": "disk"
+		},
+		{
+			"state": "providers",
+			"key": "providers",
+			"location": "disk"
+		},
+		{
+			"state": "organizations",
+			"key": "organizations",
+			"location": "disk"
+		},
+		{
+			"state": "folder",
+			"key": "folders",
+			"location": "disk"
+		},
+		{
+			"state": "collection",
+			"key": "collections",
+			"location": "disk"
+		},
+		{
+			"state": "ciphersMemory",
+			"key": "decryptedCiphers",
+			"location": "memory"
+		},
+		{
+			"state": "ciphers",
+			"key": "ciphers",
+			"location": "disk"
+		},
+		{
+			"state": "encryptedSend",
+			"key": "sendUserEncrypted",
+			"location": "disk"
+		},
+		{
+			"state": "domainSettings",
+			"key": "equivalentDomains",
+			"location": "disk"
+		},
+		{
+			"state": "policies",
+			"key": "policies",
+			"location": "disk"
+		},
+		{
+			"state": "sync",
+			"key": "lastSync",
+			"location": "disk"
+		},
+		{
+			"state": "vaultSearch",
+			"key": "isIndexing",
+			"location": "memory"
+		},
+		{
+			"state": "vaultSearch",
+			"key": "searchIndex",
+			"location": "memory"
+		},
+		{
+			"state": "ciphersMemory",
+			"key": "failedDecryptedCiphers",
+			"location": "memory"
+		},
+		{
+			"state": "eventCollection",
+			"key": "events",
+			"location": "disk"
+		}
+	],
+	"global_clearEvent_lock": [
+		{
+			"state": "masterPassword",
+			"key": "masterKey",
+			"location": "memory"
+		},
+		{
+			"state": "crypto",
+			"key": "userKey",
+			"location": "memory"
+		},
+		{
+			"state": "ciphersMemory",
+			"key": "decryptedCiphers",
+			"location": "memory"
+		},
+		{
+			"state": "vaultSearch",
+			"key": "isIndexing",
+			"location": "memory"
+		},
+		{
+			"state": "vaultSearch",
+			"key": "searchIndex",
+			"location": "memory"
+		},
+		{
+			"state": "ciphersMemory",
+			"key": "failedDecryptedCiphers",
+			"location": "memory"
+		}
+	],
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_masterPassword_masterKeyHash": "PyZorVInahg9tR2jgvJtAwyNITWzmvfkQ6H7XieCqDI=",
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_crypto_everHadUserKey": true,
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_pinUnlock_pinKeyEncryptedUserKeyPersistent": null,
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_crypto_privateKey": "2.FfT4+gSlIxa0FL68zbYeCA==|cJ7iN7/T2u1kZvtUAUJfi2lbzP0apTJyT+IP00WQT9ncnAXwl/86gmY+8HLDYhMB7ySqee9h/fuKDGxgupA5G/0s5IJH2+p84FkCdSglD24U81kNElhZ+sK0tXMzsT3NQvs6LwT8lvzveZXwWpb/aFfC06XbUyKNgRetXCF/VECbQi9BW5A53OGb2fa6Sb1l5k7UN1GeQ4aaYaJfUwEOJhDw+J1yyMwBnurpZlqKo3bHc3RQRpjo5P72Kvr2Wf7YL9apOwHQuz0k2Fx8BC1jMlwQA5OdVndXWSaY+UaJwcRTCMfKxAUTxLFvcJEY8A8O9IcyW2ZAoma1t17o3BfGf/qAgJy2hoRfKYhQa4sDD37jFkI/k049Mz9Y4MGgFVYTg+9u8XapXBPNlnZK1Y3gpgeGrmFHJHvYMqMBnSf9QKSP3tWx01BI+Y3B3qziWnbxzZHYerIA8oXIy3JO/xg3coctKA22erkgCOp9YRX8vgq88eyGKKaUCuLpcXfrG7TyNJMB+KJ2qHx3xugTs4dtUxhtmyUjCLChWj+YnsALmDB7amTziwA41Olb5AHT132+LHQBLGjc4LkRyGl4bQ8WWNbdZUy6XLFKVruQBjtjnj9hbm/H8b6vAHk1vh7Ln8SAQ8Wa2uIsesAImIJUOM0ezSlZX0MOOTW8+oZDHpLIl1nqMJLElA0qPMY0pL8KM2TYe6BygXtTp5bTe1TWet0MV2AoZfZj1Qxipg2pVSdx0ev0041V5JY7pxPKUQwethDEH+hMcNXJX/y9td8TC+YGAehEJVHc0eRlO2gFblfXVl8LXdJ4aTkqDHq0XLE7ijXXUU/ndlwyTlTsZgn+s+vxPcnYiS9hf2NjKCickS5dyWvCJLbb//xiFxH6WXEYZYMXW5Aj1xU7LmXg5zc0EROv5HoNj+HAVsPSl6RDTPbxa1pe58vlo505DOtNB5t9xjshe674wP9hO9lN0D3H1FTAJP2H5KuXLevSA7a1E0GB9pZuruHuWLnlQa3jR3xKMBEtFYl9rNZSe5liUr/ze0zSwgGVuWLz+wlMjsY82jJyn9b5rqaMjfXC1tOgjo1rahtPR0hDCUOxtEoFgrKr6U4xG17G3wCRsWDnasfGELOWamx2ChejpbHQaY02xIjF4XAvJN7oiTGEfYZS1C0bPl9pobU4YF5dlnkR9H04qugH7JRa6KaBtuduQ80Y2Rbh6s2c5Wz93VO+DCudPoJ9exX+cjoxEuid62C3gUXxL/nYi+uhnpJc6XFsWiE5r6GELvwwQHrcdjDHsJ8yIVLZqXBzsk8uu97nyxKF/+LRaRkLSYTxEGgcSQdWA8lNUZr6XyseblGRSbrVts3NdB8dxV+7ha1zlvNzHo6fgYB9aKPWb7Oq+EGZ8DidZ25iv1+oPuMTdkxkmDwArUbX/ltC4gSOTeSmVSiJG+7gCp0sulmQHr3v5c2+8d5ve36VcsrY80mFv1/KnCEAN9wy/VoPmlWCjnohub+2tAzSx4V2MTm0zSO0zFqv9GnBABxQF6vshhWVg8DpKc0DvFUW1RAkTQ7YOg6kFPJrSIrtbltLpuNcCIyHHi1t4X7m8YYwqrYoweKEjxnMSyzqY9pJqDU7BwiuFc06uev4HJ9ohRcNtST0Adw=|BgdvrvtPHQc7THj0ZknJUCqgaGnnX7vQT6yyUQdrnfY=",
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_crypto_providerKeys": {},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_crypto_organizationKeys": {},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_avatar_avatarColor": null,
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_collection_collections": {},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_pinUnlock_userKeyEncryptedPin": null,
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_biometricSettings_clientKeyHalf": null,
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_token_apiKeyClientId": null,
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_token_apiKeyClientSecret": null,
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_kdfConfig_kdfConfig": {
+		"kdfType": 0,
+		"iterations": 600000
+	},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_billing_accountProfile": {
+		"hasPremiumPersonally": false,
+		"hasPremiumFromAnyOrganization": false
+	},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_masterPassword_masterKeyEncryptedUserKey": "2.WkSIwMPFQhT2ihRHsM3ceg==|qZ80D5nRx34uLIzjMh223TQ8mt7x3a9WezhpFKcKzMA33lDnPfjXYXTUxHEf3UaXXexyJUdyRuNQv6ogoBf5LKQ/ORwPQwB6xItEdKdtNWk=|HN3RMkEyoNaXDEFkUxefvVqtX7YFVEjaldlT8JgIcnQ=",
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_config_serverConfig": {
+		"featureStates": {
+			"pm-10308-account-deprovisioning": true,
+			"pm-12337-refactor-sso-details-endpoint": true,
+			"pm-15493-restrict-item-deletion-to-can-manage-permission": true,
+			"pm-14439-policy-requirements": false,
+			"pm-16811-optimize-invite-user-flow-to-fail-fast": false,
+			"event-based-organization-integrations": false,
+			"pm-19917-separate-custom-role-permissions": true,
+			"pm-22583-refactor-import-async": true,
+			"pm-19467-create-default-location": false,
+			"pm-23113-optimize-get-members-endpoint": true,
+			"pm-9112-device-approval-persistence": false,
+			"pm-9115-two-factor-extension-data-persistence": false,
+			"email-verification": true,
+			"unauth-ui-refresh": true,
+			"pm-14938-browser-extension-login-approvals": false,
+			"pm-16117-set-initial-password-refactor": true,
+			"pm-16117-change-existing-password-refactor": true,
+			"pm-17128-recovery-code-login": true,
+			"pm-18612-otp-6-digits": true,
+			"idp-auto-submit-login": true,
+			"use-tree-walker-api-for-page-details-collection": true,
+			"inline-menu-field-qualification": true,
+			"inline-menu-positioning-improvements": true,
+			"ssh-agent": true,
+			"ssh-version-check-qa-override": false,
+			"generate-identity-fill-script-refactor": true,
+			"delay-fido2-page-script-init-within-mv2": true,
+			"notification-bar-add-login-improvements": true,
+			"block-browser-injections-by-domain": true,
+			"notification-refresh": true,
+			"enable-new-card-combined-expiry-autofill": true,
+			"macos-native-credential-sync": false,
+			"inline-menu-totp": true,
+			"windows-desktop-autotype": false,
+			"PM-8163-trial-payment": false,
+			"pm-17772-admin-initiated-sponsorships": true,
+			"use-pricing-service": true,
+			"pm-12276-breadcrumbing-for-business-features": false,
+			"pm-19422-allow-automatic-tax-updates": true,
+			"pm-199566-update-msp-to-charge-automatically": true,
+			"pm-19956-require-provider-payment-method-during-setup": true,
+			"use-organization-warnings-service": true,
+			"pm-20322-allow-trial-length-0": true,
+			"pm-21092-set-non-us-business-use-to-reverse-charge": true,
+			"pm-21383-get-provider-price-from-stripe": true,
+			"pm-21881-manage-payment-details-outside-checkout": true,
+			"pm-21821-provider-portal-takeover": true,
+			"return-error-on-existing-keypair": true,
+			"PM-4154-bulk-encryption-service": true,
+			"pm-12241-private-key-regeneration": false,
+			"argon2-default": false,
+			"userkey-rotation-v2": true,
+			"ssh-key-vault-item": true,
+			"use-sdk-for-decryption": true,
+			"pm-17987-block-type-0": true,
+			"native-carousel-flow": true,
+			"native-create-account-flow": true,
+			"import-logins-flow": true,
+			"app-review-prompt": true,
+			"mutual-tls": true,
+			"single-tap-passkey-creation": true,
+			"single-tap-passkey-authentication": true,
+			"enable-pm-bwa-sync": true,
+			"anon-addy-self-host-alias": true,
+			"simple-login-self-host-alias": true,
+			"enable-pm-flight-recorder": true,
+			"mobile-error-reporting": true,
+			"android-chrome-autofill": true,
+			"pm-18970-user-managed-privileged-apps": false,
+			"enable-pm-prelogin-settings": true,
+			"app-intents": true,
+			"persist-popup-view": true,
+			"storage-reseed-refactor": true,
+			"web-push": false,
+			"ipc-channel-framework": false,
+			"pm-19388-push-notifications-when-locked": false,
+			"desktop-send-ui-refresh": false,
+			"pm-19976-use-sdk-password-generators": false,
+			"pm-8851-browser-onboarding-nudge": true,
+			"pm-9111-extension-persist-add-edit-form": true,
+			"security-tasks": true,
+			"cipher-key-encryption": false,
+			"pm-18520-desktop-cipher-forms": true,
+			"pm-19941-migrate-cipher-domain-to-sdk": false,
+			"pm-10609-end-user-notifications": true,
+			"phishing-detection": false,
+			"pm-16442-remove-card-item-type-policy": false,
+			"pm-22134-sdk-cipher-list-view": false,
+			"pm-19315-end-user-activation-mvp": false,
+			"pm-22136-sdk-cipher-encryption": false
+		},
+		"version": "2025.7.3",
+		"gitHash": "375af7c4",
+		"server": null,
+		"utcDate": "2025-08-10T15:16:51.836Z",
+		"environment": {
+			"cloudRegion": "US",
+			"vault": "https://vault.bitwarden.com",
+			"api": "https://api.bitwarden.com",
+			"identity": "https://identity.bitwarden.com",
+			"notifications": "https://notifications.bitwarden.com",
+			"sso": "https://sso.bitwarden.com"
+		},
+		"push": {
+			"pushTechnology": 0,
+			"vapidPublicKey": null
+		},
+		"settings": {
+			"disableUserRegistration": false
+		}
+	},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_account_verifyNewDeviceLogin": true,
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_keyConnector_usesKeyConnector": false,
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_providers_providers": {},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_organizations_organizations": {},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_folder_folders": {
+		"075f13a2-e7fa-4eac-9ef6-b0ff00aa74e7": {
+			"name": "2.lvrll6snNiXQdM+dLXCbjw==|ub/CZhuLk37Wm3aDEi2zcQ==|WNUYYR2tykLSRSU+lzNvXT+baqDCBiOK2tu3S/tpmMI=",
+			"id": "075f13a2-e7fa-4eac-9ef6-b0ff00aa74e7",
+			"revisionDate": "2024-01-22T10:20:36.8233333Z"
+		},
+		"89f340aa-77e6-4126-96e4-b0ff00aad2f2": {
+			"name": "2.rJcAmq9Ui84xsVnlYS96QQ==|6FYDgd3FsotdNuUV27t3Gw==|0aKuZpCNS08l1mbNOeR5OmyD+KhZrValo06mJ+Z5XjY=",
+			"id": "89f340aa-77e6-4126-96e4-b0ff00aad2f2",
+			"revisionDate": "2024-01-22T10:21:57.07Z"
+		},
+		"a69aaa1f-65a9-4af8-a26b-b10400bd732c": {
+			"name": "2.Qo1LbUq7RyUraBzctCrxyQ==|4lphKUUgaojJxLhrvy6OpQ==|ifirEJAeYB6dc3L7UVvcPCYkxAr8VO8uV3dom005wEE=",
+			"id": "a69aaa1f-65a9-4af8-a26b-b10400bd732c",
+			"revisionDate": "2024-01-27T11:29:45.96Z"
+		}
+	},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_ciphers_ciphers": {
+		"457ab14f-7b2f-4756-8532-b0ff00aa6bba": {
+			"id": "457ab14f-7b2f-4756-8532-b0ff00aa6bba",
+			"organizationId": null,
+			"folderId": "075f13a2-e7fa-4eac-9ef6-b0ff00aa74e7",
+			"edit": true,
+			"viewPassword": true,
+			"permissions": {
+				"response": {
+					"delete": true,
+					"restore": true
+				},
+				"delete": true,
+				"restore": true
+			},
+			"organizationUseTotp": false,
+			"favorite": false,
+			"revisionDate": "2025-07-22T07:13:08.6966667Z",
+			"type": 1,
+			"name": "2.CKid99aFOyIiATBku15wqA==|mmtFjLLdtHLfai40sypBtSkaqCOt2kqJSw6mII4Urgg=|PJLRYKIjc1kjyyqpjaF8k54QuWggaPiILYh9xDscC3U=",
+			"notes": null,
+			"collectionIds": [],
+			"creationDate": "2024-01-22T10:20:28.99Z",
+			"deletedDate": null,
+			"reprompt": 0,
+			"key": null,
+			"login": {
+				"username": "2.qH/ghDZwgV8i9EMYx3ufWA==|aplV3rgfD6kpKCd8uUILXQ==|5VWrU33HUq1QJ4vtfC/s8+28DWOl/3AM+nTJNL8I+Vo=",
+				"password": "2.LP8iTWfwRA9msLcwQV2bXg==|UoEBJv3pbiKc/x6c00qFqA==|vPb4hJn6DZXIhnwgakZ8wbJQpjJRrm15dUPLz/XoxZ0=",
+				"passwordRevisionDate": "2025-07-22T10:43:07.518Z",
+				"totp": null,
+				"autofillOnPageLoad": null,
+				"uris": []
+			},
+			"passwordHistory": [
+				{
+					"password": "2.MwpJfinfX98SQc44gkI58w==|0II7c+yeZvtk60lbdvOHzQ==|c0xWI6+aFogjLjYBNeOmTN+rnA/1v4lwTC7WJunbP3w=",
+					"lastUsedDate": "2025-07-22T10:43:07.518Z"
+				},
+				{
+					"password": "2.We2Ho2Edjaz2QizoEg7+yQ==|Fj7LUGr2ogQDrOyIIEsyZg==|rFOgkXwiqjbM6Jky8mvMUbFwDvsxxYLZ5oTjPybMLyw=",
+					"lastUsedDate": "2025-03-15T08:21:06.634Z"
+				},
+				{
+					"password": "2.uGdv4Diz1gScMcV83BmitA==|hW46PXIrOOUnODc6OZ6Ddt9PKZFSW4iyVQ6OfbYeqp8=|9scnuuypqpUgQrvdhcaGB7nxgXID7FMEH/I5VMSHXJ0=",
+					"lastUsedDate": "2024-12-09T11:53:29.893Z"
+				},
+				{
+					"password": "2.KqqV6y0tuswfM84WlvFk+A==|Cx+wRnTZP3gWuTiExx3T0H5H9tIv82+rRVGZbLwwQAg=|mGwnXc41SMGXUob3vbcKxvdtcSrWLkdDcQG4VyXDypk=",
+					"lastUsedDate": "2024-09-01T12:31:41.959Z"
+				},
+				{
+					"password": "2.XC6Z1GO+rOYbEyncj1oTcQ==|wFSDQX8hkeivMIXpP4EuVA==|kiYhD7gkI0uracCa5HgQW26SaYRGOt3Ch8VPDNY7B+8=",
+					"lastUsedDate": "2024-07-20T07:27:30.412Z"
+				}
+			]
+		},
+		"f64a5039-307f-4c82-823f-b0ff00aabe48": {
+			"id": "f64a5039-307f-4c82-823f-b0ff00aabe48",
+			"organizationId": null,
+			"folderId": "075f13a2-e7fa-4eac-9ef6-b0ff00aa74e7",
+			"edit": true,
+			"viewPassword": true,
+			"permissions": {
+				"response": {
+					"delete": true,
+					"restore": true
+				},
+				"delete": true,
+				"restore": true
+			},
+			"organizationUseTotp": false,
+			"favorite": false,
+			"revisionDate": "2024-01-22T10:21:39.4366667Z",
+			"type": 1,
+			"name": "2.H2fitIOxIN6UsWA0kvDsBw==|4JHaN9o+MuqAhQZhxBGj3MthAep13jJ2Y7Hi/CynMWc=|t7NHSQbVpU7BTvXdMPS1OahfV7RLe7iQUmDiMioQ4ZY=",
+			"notes": null,
+			"collectionIds": [],
+			"creationDate": "2024-01-22T10:21:39.4366667Z",
+			"deletedDate": null,
+			"reprompt": 0,
+			"key": null,
+			"login": {
+				"username": "2.qTYmlfLBYpJTN5WzuDciXw==|smT21x17mCa2F3EHySIH4A==|3JfcbgyR9R151woQZqhqGOb6scn/CpQtv92zUCTV2sQ=",
+				"password": "2.irLcR00XSuyXqlmsLQ7+TA==|hujIZSbC2zbJTnedVadTFA==|koR4LKqoTEFekIBguTk0YX9GdduaSXQF6SWjniGw8aI=",
+				"passwordRevisionDate": null,
+				"totp": null,
+				"autofillOnPageLoad": null
+			}
+		},
+		"63ccca70-e6d2-4769-985b-b0ff00aafcb4": {
+			"id": "63ccca70-e6d2-4769-985b-b0ff00aafcb4",
+			"organizationId": null,
+			"folderId": "89f340aa-77e6-4126-96e4-b0ff00aad2f2",
+			"edit": true,
+			"viewPassword": true,
+			"permissions": {
+				"response": {
+					"delete": true,
+					"restore": true
+				},
+				"delete": true,
+				"restore": true
+			},
+			"organizationUseTotp": false,
+			"favorite": false,
+			"revisionDate": "2024-01-22T10:22:32.7033333Z",
+			"type": 1,
+			"name": "2.i9NYssXFEZR6dufh3Q86Xg==|5jD7+fqdWGc8sDqLFSIiOQ==|XG/GYnCN4Welju0hIi0tzoz0IptldCGqdrm8y0k9zB0=",
+			"notes": null,
+			"collectionIds": [],
+			"creationDate": "2024-01-22T10:22:32.7033333Z",
+			"deletedDate": null,
+			"reprompt": 0,
+			"key": null,
+			"login": {
+				"username": "2.d1fVwa1R/D0bjFK9VehhiA==|LYxqvFln7DmgoNa+gFUu8Q==|AUJD8Li+ZFUXj4daF6EogqkGnqwOhfLGYx1QSSJOITI=",
+				"password": "2.QxkUU3nEPAEpHjLvsxoA/A==|ESplddBzOvkm+wZvq0QK33kh6DBhq8qoJab9IOfKSs4=|pfWbp31ok5dPd+c0ZsJGJnCu855lfoIbrK+y+Ei0hX4=",
+				"passwordRevisionDate": null,
+				"totp": null,
+				"autofillOnPageLoad": null
+			}
+		},
+		"b3aea1d7-8c6f-4a5b-9bb8-b10400bd9966": {
+			"id": "b3aea1d7-8c6f-4a5b-9bb8-b10400bd9966",
+			"organizationId": null,
+			"folderId": null,
+			"edit": true,
+			"viewPassword": true,
+			"permissions": {
+				"response": {
+					"delete": true,
+					"restore": true
+				},
+				"delete": true,
+				"restore": true
+			},
+			"organizationUseTotp": false,
+			"favorite": false,
+			"revisionDate": "2024-07-27T06:52:30.3266667Z",
+			"type": 1,
+			"name": "2.sxBqx9QNtw/sVQwbIibLQA==|DZ4Ih6Ye67wjYOo5cCP7JsyOQEUgtuG5O1TTPLBqpu0=|FJA48vwdFIXIULWUbDl7kbyfbqyvxCGZulSPlsYSSzA=",
+			"notes": null,
+			"collectionIds": [],
+			"creationDate": "2024-01-27T11:30:18.5766667Z",
+			"deletedDate": null,
+			"reprompt": 0,
+			"key": "2.SvV8qLt1vPmcXzJvWn9fDQ==|eyja3MiB5WP+4Nx0BHaUJ1t0uKrppWvnqpditZ9EvUmQqhlupys1930cmPPvtabtv/jidU9062nqUzirKRxm0NTLCUZhldtteYM4i6ubJKw=|DxFG7HtxKL5t0PrZjQvd0iuwzlJ6A+OFLMXUPPwZoc8=",
+			"login": {
+				"username": "2.RiKwA+BfOhYF9pbnMfl9GQ==|WBMay1y9Px06XYX/J3Wb5Q==|lV36j0qQnIEa92iNza3iTzGqnzPp+kBgk5Xi0QG1bNQ=",
+				"password": "2.AFMJc/h2zw7JfX2BfgDwbQ==|kzLHMnjGGUF/Asf5PSgQlA==|4FxAbkNswAk/9glnZHL3WVVb4at1bL+TMxxfYpdYycw=",
+				"passwordRevisionDate": "2024-07-27T06:52:30.138Z",
+				"totp": null,
+				"autofillOnPageLoad": null,
+				"uris": [
+					{
+						"match": null,
+						"uri": "2.YgTwRiBYshoYDVLGSSLd4Q==|bwMrSxemstIco851P0PxCRui09iqgwsPBBZJOAv3sXa0hD/fOH7LorfG8w/GVYJr|tRRGJcf+3TklVWwuJNXjcWzrylx/18cftp8GzUtVSQE=",
+						"uriChecksum": "2.Hz7DVF3l6qbkftDinmnzFw==|cVsJkj7OQFRkGHrR9ZYiqPcZ/36pDQpcL/mB28IDIoe9LWu5wbHkP9S1P9mA15U0|OVek5A6z80DLSqXY08r0XCXTf4HHBsbqiosSxxcQV34="
+					}
+				]
+			},
+			"passwordHistory": [
+				{
+					"password": "2.Vg0i6v/QILLi5NK7Hi+p0g==|E6MAYq9Ps8nXAlbSAPvUhQ==|HlHkjfI3tLoTVM3sSuCWGl72eEh/8vKxtNyUtPRiHmU=",
+					"lastUsedDate": "2024-07-27T06:52:30.138Z"
+				}
+			]
+		},
+		"201f1e19-0065-4a98-93eb-b10400c18b79": {
+			"id": "201f1e19-0065-4a98-93eb-b10400c18b79",
+			"organizationId": null,
+			"folderId": "a69aaa1f-65a9-4af8-a26b-b10400bd732c",
+			"edit": true,
+			"viewPassword": true,
+			"permissions": {
+				"response": {
+					"delete": true,
+					"restore": true
+				},
+				"delete": true,
+				"restore": true
+			},
+			"organizationUseTotp": false,
+			"favorite": false,
+			"revisionDate": "2024-01-27T11:44:55.2666667Z",
+			"type": 1,
+			"name": "2.v9CJNAYfQtV0Sf4arJvxMw==|6lNU99/LhSM2YVF5YW9OLeaCNl8rE3FbYf6d35Q/ses/REnqtxgVdNUeGAn9WJYj|w/5oZLFx/qe8cN4mGbE6S4pPXjapgb3FlPH5mZZCjuw=",
+			"notes": null,
+			"collectionIds": [],
+			"creationDate": "2024-01-27T11:44:40.5033333Z",
+			"deletedDate": null,
+			"reprompt": 0,
+			"key": null,
+			"login": {
+				"username": "2.Pt5KjQmc+Hy+YUTuj0iQaA==|//iJ8Ztgj4+uB9uTG7+c3Q==|l953wm0dMetgppodurZV7lOAzcOm8wLhN9BUA+6axgk=",
+				"password": "2.OUiJ+mrxL5O9PYRs9DzOug==|YACNAWLu2z4tS1Dx1nL+6A==|6yzoWfiIPqNQ1/xILeKAtlrQAo0yrCYIuPYDB1GwKMA=",
+				"passwordRevisionDate": null,
+				"totp": null,
+				"autofillOnPageLoad": null,
+				"uris": []
+			}
+		},
+		"d86a9324-acc4-4732-a893-b1e00098ecc5": {
+			"id": "d86a9324-acc4-4732-a893-b1e00098ecc5",
+			"organizationId": null,
+			"folderId": null,
+			"edit": true,
+			"viewPassword": true,
+			"permissions": {
+				"response": {
+					"delete": true,
+					"restore": true
+				},
+				"delete": true,
+				"restore": true
+			},
+			"organizationUseTotp": false,
+			"favorite": false,
+			"revisionDate": "2025-04-15T11:33:49.9833333Z",
+			"type": 1,
+			"name": "2.+xQuVb6DzoB25HHwRe/fEQ==|weIHdSrImc3gmZ87Fj2zcg==|ZImAvQ1qef6dZzdJMcxkMBQdSN6WrMpTSLWnSXfDi/E=",
+			"notes": null,
+			"collectionIds": [],
+			"creationDate": "2024-09-03T09:16:46.9466667Z",
+			"deletedDate": null,
+			"reprompt": 0,
+			"key": null,
+			"login": {
+				"username": "2.V5fgKj8064DSj+tM+PZ5Gg==|s5CdVVbzWb6Fwo6heKrNFIZ4HGqxW+KepxCoe28WB7c=|XZbjVI2kD2WMXn2SHr3h93QpGf73U+JaUCb02AaGAro=",
+				"password": "2.fXw9e/Hh0CeqJsEuhhjDsw==|US72aJp1+f//vjpmdRdo3Q==|8GM5l26HgiV5N3SLEw5NkB297auhe5H8h8PjRCKr2/w=",
+				"passwordRevisionDate": "2025-04-15T11:33:49.704Z",
+				"totp": null,
+				"autofillOnPageLoad": null,
+				"uris": []
+			},
+			"passwordHistory": [
+				{
+					"password": "2.sxnptUoADL2SmJNdsIkvLg==|+li9XVDpJxkRxR0BSUDY/Q==|1MtygcDFW1b5OgrZUxOpJ1gYpcCROorICtfQsOggJVI=",
+					"lastUsedDate": "2025-04-15T11:33:49.704Z"
+				}
+			]
+		},
+		"96e8c907-0697-4335-aa08-b20e0070d75b": {
+			"id": "96e8c907-0697-4335-aa08-b20e0070d75b",
+			"organizationId": null,
+			"folderId": null,
+			"edit": true,
+			"viewPassword": true,
+			"permissions": {
+				"response": {
+					"delete": true,
+					"restore": true
+				},
+				"delete": true,
+				"restore": true
+			},
+			"organizationUseTotp": false,
+			"favorite": false,
+			"revisionDate": "2024-10-22T09:54:32.92Z",
+			"type": 1,
+			"name": "2.0wXp3fo+bwzNfvl3D+lxdQ==|3PezoLtFTpn/4pNNwyf7BzPlcWWyl1zDRGPtaB7VjgIir665GZYHlMZb6IisAYSV|wRkrN3MytDgw0OPrS49y57O6GiMC9CguDBE1bH+YvWs=",
+			"notes": null,
+			"collectionIds": [],
+			"creationDate": "2024-10-19T06:50:50.54Z",
+			"deletedDate": null,
+			"reprompt": 0,
+			"key": null,
+			"login": {
+				"username": "2.upR+YitqtnWBujVQcNgNnA==|PY/re5aAgf2bLXESQRxQGA==|a7n8neAYrpymPCf52eaJdXaAmwWCEWe+2F6dl8fLgxA=",
+				"password": "2.6I9xAByqrqDsdfJgxLoXKQ==|92m1BXugyWFUAEcxZPjpiQ==|P1afGv4AgSt8zkQydg/wjYU+mOj0OSyNoOMvn70tY9s=",
+				"passwordRevisionDate": "2024-10-22T09:54:32.693Z",
+				"totp": null,
+				"autofillOnPageLoad": null,
+				"uris": []
+			},
+			"passwordHistory": [
+				{
+					"password": "2.TrtBA2AEruHH3/HDUJUQRQ==|5v5xSUAb/96utgFRb4Pdxg==|u0bQA8xQieZj/1qrZMjjq2Q16ev9WA2SSyNdICaevo8=",
+					"lastUsedDate": "2024-10-22T09:54:32.693Z"
+				}
+			]
+		}
+	},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_encryptedSend_sendUserEncrypted": {},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_domainSettings_equivalentDomains": [],
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_policies_policies": {},
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_sync_lastSync": "2025-08-10T15:16:50.993Z",
+	"user_a91ceb84-4c2f-4995-b3d4-b0ff00a9afa8_eventCollection_events": []
+}

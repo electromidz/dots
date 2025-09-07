@@ -1,0 +1,25 @@
+2025/09/07-13:05:57.476 142f Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_gram.pod.ir_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/07-13:05:57.476 142f Recovering log #172
+2025/09/07-13:05:57.477 142f Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_gram.pod.ir_0.indexeddb.leveldb/000172.log 
+2025/09/07-13:05:57.477 142f Delete type=2 #171
+2025/09/07-13:05:57.498 1431 Level-0 table #177: started
+2025/09/07-13:05:57.500 1431 Level-0 table #177: 654 bytes OK
+2025/09/07-13:05:57.502 1431 Delete type=0 #172
+2025/09/07-13:05:57.503 1430 Manual compaction at level-0 from '\x005\x00\x00\x00' @ 72057594037927935 : 1 .. '\x006\x00\x00\x00' @ 0 : 0; will stop at '\x005\x00\x00\x05' @ 1118 : 1
+2025/09/07-13:05:57.503 1430 Compacting 1@0 + 1@1 files
+2025/09/07-13:05:57.506 1430 Generated table #178@0: 11 keys, 625 bytes
+2025/09/07-13:05:57.506 1430 Compacted 1@0 + 1@1 files => 625 bytes
+2025/09/07-13:05:57.508 1430 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/07-13:05:57.508 1430 Delete type=2 #177
+2025/09/07-13:05:57.508 1430 Manual compaction at level-0 from '\x005\x00\x00\x05' @ 1118 : 1 .. '\x006\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/07-13:05:57.594 1430 Level-0 table #180: started
+2025/09/07-13:05:57.596 1430 Level-0 table #180: 1218 bytes OK
+2025/09/07-13:05:57.599 1430 Delete type=0 #176
+2025/09/07-13:05:57.599 1430 Delete type=2 #174
+2025/09/07-13:05:57.599 1430 Manual compaction at level-0 from '\x006\x00\x00\x00' @ 72057594037927935 : 1 .. '\x007\x00\x00\x00' @ 0 : 0; will stop at '\x006\x00\x00\x05' @ 1149 : 1
+2025/09/07-13:05:57.599 1430 Compacting 1@0 + 1@1 files
+2025/09/07-13:05:57.602 1430 Generated table #181@0: 19 keys, 984 bytes
+2025/09/07-13:05:57.602 1430 Compacted 1@0 + 1@1 files => 984 bytes
+2025/09/07-13:05:57.604 1430 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/07-13:05:57.605 1430 Delete type=2 #180
+2025/09/07-13:05:57.605 1430 Manual compaction at level-0 from '\x006\x00\x00\x05' @ 1149 : 1 .. '\x007\x00\x00\x00' @ 0 : 0; will stop at (end)

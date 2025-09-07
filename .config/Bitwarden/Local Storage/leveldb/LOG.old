@@ -1,0 +1,3 @@
+2025/08/10-13:10:27.169 efcb Reusing MANIFEST /home/o/.config/Bitwarden/Local Storage/leveldb/MANIFEST-000001
+2025/08/10-13:10:27.222 efcb Recovering log #3
+2025/08/10-13:10:27.222 efcb Reusing old log /home/o/.config/Bitwarden/Local Storage/leveldb/000003.log 

@@ -1,0 +1,26 @@
+2025/08/23-19:27:09.339 9e947 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.lenovo.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/23-19:27:09.339 9e947 Recovering log #4
+2025/08/23-19:27:09.339 9e947 Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.lenovo.com_0.indexeddb.leveldb/000004.log 
+2025/08/23-19:27:09.564 9e953 Level-0 table #8: started
+2025/08/23-19:27:09.566 9e953 Level-0 table #8: 1671 bytes OK
+2025/08/23-19:27:09.570 9e953 Delete type=0 #4
+2025/08/23-19:27:09.570 9e947 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/23-19:27:47.820 9e948 Level-0 table #10: started
+2025/08/23-19:27:47.822 9e948 Level-0 table #10: 249 bytes OK
+2025/08/23-19:27:47.825 9e948 Delete type=0 #7
+2025/08/23-19:27:47.825 9e948 Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x00\x00\x002\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 92 : 0
+2025/08/23-19:27:47.825 9e948 Compacting 1@0 + 1@1 files
+2025/08/23-19:27:47.828 9e948 Generated table #11@0: 40 keys, 1212 bytes
+2025/08/23-19:27:47.828 9e948 Compacted 1@0 + 1@1 files => 1212 bytes
+2025/08/23-19:27:47.831 9e948 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/23-19:27:47.831 9e948 Delete type=2 #10
+2025/08/23-19:27:47.831 9e948 Delete type=2 #8
+2025/08/23-19:27:47.831 9e948 Manual compaction at level-0 from '\x00\x00\x00\x002\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 92 : 0 .. (end); will stop at (end)
+2025/08/23-19:27:47.831 9e948 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x01\x02\x013\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x004\x001\x003\x007\x003\x006\x003\x008\x004\x005\x007\x006\x00:\x00w\x00e\x00b\x00:\x004\x001\x006\x00a\x006\x00d\x002\x004\x007\x001\x00a\x00d\x001\x005\x00b\x004\x004\x00f\x000\x007\x00a\x005' @ 68 : 1
+2025/08/23-19:27:47.831 9e948 Compacting 1@1 + 1@2 files
+2025/08/23-19:27:47.834 9e948 Generated table #12@1: 21 keys, 935 bytes
+2025/08/23-19:27:47.835 9e948 Compacted 1@1 + 1@2 files => 935 bytes
+2025/08/23-19:27:47.837 9e948 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/23-19:27:47.837 9e948 Delete type=2 #11
+2025/08/23-19:27:47.837 9e948 Delete type=2 #5
+2025/08/23-19:27:47.837 9e948 Manual compaction at level-1 from '\x00\x02\x01\x02\x013\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x004\x001\x003\x007\x003\x006\x003\x008\x004\x005\x007\x006\x00:\x00w\x00e\x00b\x00:\x004\x001\x006\x00a\x006\x00d\x002\x004\x007\x001\x00a\x00d\x001\x005\x00b\x004\x004\x00f\x000\x007\x00a\x005' @ 68 : 1 .. (end); will stop at (end)

@@ -1,0 +1,6 @@
+2025/08/23-19:06:04.350 9e947 Creating DB /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.lenovo.com_0.indexeddb.leveldb since it was missing.
+2025/08/23-19:06:04.359 9e947 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.lenovo.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/23-19:06:04.404 9e953 Level-0 table #5: started
+2025/08/23-19:06:04.408 9e953 Level-0 table #5: 670 bytes OK
+2025/08/23-19:06:04.410 9e953 Delete type=0 #3
+2025/08/23-19:06:04.411 9e947 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

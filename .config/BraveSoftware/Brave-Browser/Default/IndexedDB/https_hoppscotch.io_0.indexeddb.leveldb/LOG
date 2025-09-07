@@ -1,0 +1,14 @@
+2025/08/16-16:23:01.683 734 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_hoppscotch.io_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/16-16:23:01.683 734 Recovering log #20
+2025/08/16-16:23:01.683 734 Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_hoppscotch.io_0.indexeddb.leveldb/000020.log 
+2025/08/16-16:23:01.683 734 Delete type=2 #18
+2025/08/16-16:23:01.705 735 Level-0 table #25: started
+2025/08/16-16:23:01.707 735 Level-0 table #25: 1459 bytes OK
+2025/08/16-16:23:01.709 735 Delete type=0 #20
+2025/08/16-16:23:01.709 733 Manual compaction at level-0 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at '\x00\x08\x00\x00\x05' @ 291 : 1
+2025/08/16-16:23:01.709 733 Compacting 1@0 + 1@1 files
+2025/08/16-16:23:01.713 733 Generated table #26@0: 22 keys, 1105 bytes
+2025/08/16-16:23:01.713 733 Compacted 1@0 + 1@1 files => 1105 bytes
+2025/08/16-16:23:01.715 733 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/16-16:23:01.715 733 Delete type=2 #25
+2025/08/16-16:23:01.715 733 Manual compaction at level-0 from '\x00\x08\x00\x00\x05' @ 291 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,77 @@
+[2025-06-23 12:05:55.657] [info]  [db] Initialized DB client
+[2025-06-23 12:05:55.737] [warn]  No `HydrateFallback` element provided to render during initial hydration
+[2025-06-23 12:09:18.842] [error] Error: bad public key size
+    at Ke (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:740:60944)
+    at v.box.before (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:740:62353)
+    at v.box.open (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:740:62483)
+    at open (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:7221)
+    at submitAuthCode (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:12223)
+    at async Object.action$2 [as action] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:1813:10559)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:10788
+    at async callLoaderOrAction (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:11313)
+    at async Promise.all (index 0)
+    at async defaultDataStrategy (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:6779)
+    at async callDataStrategyImpl (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:9769)
+    at async hr (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:30090)
+    at async $t (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:25817)
+    at async Object.Ut [as fetch] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:24882)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:30008
+    at async Object.submit (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:31943)
+[2025-06-23 12:13:00.934] [error] TypeError: Failed to fetch
+    at file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/sentry-C69ZJ2-M.js:104:5348
+    at decodeBase64 (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:11587)
+    at submitAuthCode (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:12046)
+    at Object.action$2 [as action] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:1813:10565)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:10788
+    at async callLoaderOrAction (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:11313)
+    at async Promise.all (index 0)
+    at async defaultDataStrategy (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:6779)
+    at async callDataStrategyImpl (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:9769)
+    at async hr (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:30090)
+    at async $t (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:25817)
+    at async Object.Ut [as fetch] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:24882)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:30008
+    at async Object.submit (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:31943)
+[2025-06-23 12:13:00.935] [error] Error: Failed to decode base64
+    at decodeBase64 (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:11668)
+    at async submitAuthCode (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:12040)
+    at async Object.action$2 [as action] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:1813:10559)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:10788
+    at async callLoaderOrAction (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:11313)
+    at async Promise.all (index 0)
+    at async defaultDataStrategy (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:6779)
+    at async callDataStrategyImpl (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:9769)
+    at async hr (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:30090)
+    at async $t (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:25817)
+    at async Object.Ut [as fetch] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:24882)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:30008
+    at async Object.submit (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:31943)
+[2025-06-23 12:13:21.438] [error] TypeError: Failed to fetch
+    at file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/sentry-C69ZJ2-M.js:104:5348
+    at decodeBase64 (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:11587)
+    at submitAuthCode (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:12046)
+    at Object.action$2 [as action] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:1813:10565)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:10788
+    at async callLoaderOrAction (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:11313)
+    at async Promise.all (index 0)
+    at async defaultDataStrategy (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:6779)
+    at async callDataStrategyImpl (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:9769)
+    at async hr (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:30090)
+    at async $t (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:25817)
+    at async Object.Ut [as fetch] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:24882)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:30008
+    at async Object.submit (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:31943)
+[2025-06-23 12:13:21.438] [error] Error: Failed to decode base64
+    at decodeBase64 (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:11668)
+    at async submitAuthCode (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:742:12040)
+    at async Object.action$2 [as action] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:1813:10559)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:10788
+    at async callLoaderOrAction (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:11313)
+    at async Promise.all (index 0)
+    at async defaultDataStrategy (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:6779)
+    at async callDataStrategyImpl (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:64:9769)
+    at async hr (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:30090)
+    at async $t (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:25817)
+    at async Object.Ut [as fetch] (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:63:24882)
+    at async file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:30008
+    at async Object.submit (file:///tmp/.mount_InsomnLxZxvC/resources/app.asar/mainWindow-CD-SEKN7.js:66:31943)

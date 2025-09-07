@@ -1,0 +1,28 @@
+{
+    "bean": {
+        "_v": 0,
+        "addr": "www.speedtest.net",
+        "name": "🚀 (user) 2 ws]",
+        "pass": "eb00745a-ac04-4267-b5c7-14b08bce920d",
+        "port": 443,
+        "stream": {
+            "alpn": "h2,http/1.1",
+            "ed_len": 0,
+            "host": "elements-silk-cables-conclusions.trycloudflare.com",
+            "insecure": true,
+            "mux_s": 0,
+            "net": "ws",
+            "sec": "tls",
+            "sni": "elements-silk-cables-conclusions.trycloudflare.com",
+            "utls": "chrome"
+        }
+    },
+    "gid": 0,
+    "id": 4,
+    "traffic": {
+        "dl": 0,
+        "ul": 0
+    },
+    "type": "vless",
+    "yc": -1
+}

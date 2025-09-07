@@ -1,0 +1,30 @@
+2025/07/14-15:16:54.180 40153 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_coinmarketcap.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/07/14-15:16:54.180 40153 Recovering log #46
+2025/07/14-15:16:54.200 40153 Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_coinmarketcap.com_0.indexeddb.leveldb/000046.log 
+2025/07/14-15:18:07.908 40154 Level-0 table #51: started
+2025/07/14-15:18:07.983 40154 Level-0 table #51: 1446963 bytes OK
+2025/07/14-15:18:07.987 40154 Delete type=0 #46
+2025/07/14-15:18:12.545 40153 Compacting 1@1 + 1@2 files
+2025/07/14-15:18:12.561 40153 Generated table #52@1: 278 keys, 23276 bytes
+2025/07/14-15:18:12.561 40153 Compacted 1@1 + 1@2 files => 23276 bytes
+2025/07/14-15:18:12.563 40153 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/07/14-15:18:12.563 40153 Delete type=2 #48
+2025/07/14-15:18:12.563 40153 Delete type=2 #51
+2025/07/14-15:21:12.773 40155 Level-0 table #54: started
+2025/07/14-15:21:12.815 40155 Level-0 table #54: 1433090 bytes OK
+2025/07/14-15:21:12.818 40155 Delete type=0 #50
+2025/07/14-15:21:22.394 40153 Compacting 1@1 + 1@2 files
+2025/07/14-15:21:22.422 40153 Generated table #55@1: 298 keys, 24688 bytes
+2025/07/14-15:21:22.422 40153 Compacted 1@1 + 1@2 files => 24688 bytes
+2025/07/14-15:21:22.425 40153 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/07/14-15:24:18.133 40155 Level-0 table #57: started
+2025/07/14-15:24:18.153 40155 Level-0 table #57: 1436823 bytes OK
+2025/07/14-15:24:18.156 40155 Delete type=0 #53
+2025/07/14-15:24:18.156 40155 Delete type=2 #54
+2025/07/14-15:24:18.156 40155 Delete type=2 #52
+2025/07/14-15:24:22.559 40154 Compacting 1@1 + 1@2 files
+2025/07/14-15:24:22.571 40154 Generated table #58@1: 302 keys, 24826 bytes
+2025/07/14-15:24:22.571 40154 Compacted 1@1 + 1@2 files => 24826 bytes
+2025/07/14-15:24:22.575 40154 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/07/14-15:24:22.575 40154 Delete type=2 #57
+2025/07/14-15:24:22.575 40154 Delete type=2 #55

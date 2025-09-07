@@ -1,0 +1,24 @@
+2025/08/30-13:12:11.662 802 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/30-13:12:11.662 802 Recovering log #56
+2025/08/30-13:12:11.686 802 Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000056.log 
+2025/08/30-13:12:18.071 802 Level-0 table #62: started
+2025/08/30-13:12:18.116 802 Level-0 table #62: 3183429 bytes OK
+2025/08/30-13:12:18.121 802 Delete type=0 #56
+2025/08/30-13:12:39.165 80e Compacting 1@1 + 1@2 files
+2025/08/30-13:12:39.238 80e Generated table #63@1: 133 keys, 428865 bytes
+2025/08/30-13:12:39.238 80e Compacted 1@1 + 1@2 files => 428865 bytes
+2025/08/30-13:12:39.242 80e compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/30-13:12:39.243 80e Delete type=2 #62
+2025/08/30-13:12:39.244 80e Delete type=2 #59
+2025/08/30-13:42:33.134 802 Level-0 table #65: started
+2025/08/30-13:42:33.159 802 Level-0 table #65: 2690380 bytes OK
+2025/08/30-13:42:33.163 802 Delete type=0 #61
+2025/08/30-13:42:33.163 802 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/08/30-13:42:33.163 802 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x01\x01\x02\x01(\x00S\x00t\x00o\x00r\x00e\x00d\x00N\x00e\x00t\x00w\x00o\x00r\x00k\x00F\x00e\x00t\x00c\x00h\x00C\x00o\x00u\x00n\x00t\x00e\x00r\x00s\x00:\x00:\x00S\x00T\x00A\x00T\x00I\x00C\x00_\x00A\x00S\x00S\x00E\x00T' @ 26564 : 0
+2025/08/30-13:42:33.163 802 Compacting 1@1 + 1@2 files
+2025/08/30-13:42:33.173 802 Generated table #66@1: 93 keys, 284412 bytes
+2025/08/30-13:42:33.173 802 Compacted 1@1 + 1@2 files => 284412 bytes
+2025/08/30-13:42:33.176 802 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/30-13:42:33.177 802 Delete type=2 #65
+2025/08/30-13:42:33.177 802 Delete type=2 #63
+2025/08/30-13:42:33.177 802 Manual compaction at level-1 from '\x00\x01\x01\x02\x01(\x00S\x00t\x00o\x00r\x00e\x00d\x00N\x00e\x00t\x00w\x00o\x00r\x00k\x00F\x00e\x00t\x00c\x00h\x00C\x00o\x00u\x00n\x00t\x00e\x00r\x00s\x00:\x00:\x00S\x00T\x00A\x00T\x00I\x00C\x00_\x00A\x00S\x00S\x00E\x00T' @ 26564 : 0 .. (end); will stop at (end)

@@ -1,0 +1,15 @@
+2025/08/25-14:35:55.137 623 Reusing MANIFEST /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_medium.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/25-14:35:55.137 623 Recovering log #11
+2025/08/25-14:35:55.138 623 Reusing old log /home/o/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_medium.com_0.indexeddb.leveldb/000011.log 
+2025/08/25-14:37:06.047 623 Level-0 table #16: started
+2025/08/25-14:37:06.052 623 Level-0 table #16: 18198 bytes OK
+2025/08/25-14:37:06.056 623 Delete type=0 #11
+2025/08/25-14:37:06.056 623 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/08/25-14:37:06.057 623 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x01\x01\x1f\x03\x00 \xa7\x8f\x0e\x8eyB\x00\x01\x13\x00m\x00e\x00r\x000\x00i\x00o\x00v\x00k\x001\x00r\x003\x00q\x00t\x00f\x007\x000\x00e\x00k\x00v' @ 4226 : 1
+2025/08/25-14:37:06.057 623 Compacting 1@1 + 1@2 files
+2025/08/25-14:37:06.063 623 Generated table #17@1: 281 keys, 13933 bytes
+2025/08/25-14:37:06.063 623 Compacted 1@1 + 1@2 files => 13933 bytes
+2025/08/25-14:37:06.066 623 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/25-14:37:06.067 623 Delete type=2 #16
+2025/08/25-14:37:06.067 623 Delete type=2 #13
+2025/08/25-14:37:06.068 623 Manual compaction at level-1 from '\x00\x01\x01\x1f\x03\x00 \xa7\x8f\x0e\x8eyB\x00\x01\x13\x00m\x00e\x00r\x000\x00i\x00o\x00v\x00k\x001\x00r\x003\x00q\x00t\x00f\x007\x000\x00e\x00k\x00v' @ 4226 : 1 .. (end); will stop at (end)
